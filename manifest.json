@@ -1,0 +1,12 @@
+{
+  "background_color": "#0a111f",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "Bangladesh Train Simulator",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "BD Train Simulator",
+  "start_url": "/",
+  "theme_color": "#17a149",
+  "description": "Realistic Bangladesh Train Simulator featuring authentic trains, railway stations, beautiful countryside and immersive driving experience."
+}
