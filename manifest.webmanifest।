@@ -8,5 +8,18 @@
   "short_name": "BD Train Simulator",
   "start_url": "/",
   "theme_color": "#17a149",
-  "description": "Realistic Bangladesh Train Simulator featuring authentic trains, railway stations, beautiful countryside and immersive driving experience."
+  "description": "Realistic Bangladesh Train Simulator featuring authentic trains and railway stations.",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
 }
